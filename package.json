@@ -1,0 +1,26 @@
+{
+  "name": "dgf-8-backend",
+  "version": "1.0.0",
+  "description": "메리츠화재 둔산8지점 리쿠르팅 랜딩페이지 백엔드",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "resend": "^4.5.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.15.3",
+    "@vercel/node": "^5.7.15",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
